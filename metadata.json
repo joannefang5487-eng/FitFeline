@@ -1,0 +1,7 @@
+{
+  "name": "SkyFit Pet",
+  "description": "A pastel-themed fitness companion app featuring a customizable virtual pet, food tracking via Gemini AI, workout calendar, and social competition.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
